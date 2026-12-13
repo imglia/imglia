@@ -13,10 +13,10 @@ afraid of getting wrong.
 That's what led me to UX research. I like sitting down with people, hearing how
 they really use things, and designing from there.
 
-- ✨ **Exploring** how beginners learn with AI design tools (see GenUI below)
-- 🎓 **Studying** M.S. Human-Centered Design at Pace University
-- 🌱 **Looking for** UX and product design internships
-- 🎨 **Off the clock** sketching, brown sugar milk tea, and adding to my Hirono collection
+-  **Exploring** how beginners learn with AI design tools (see GenUI below)
+-  **Studying** M.S. Human-Centered Design at Pace University
+-  **Looking for** UX and product design internships
+-  **Off the clock** sketching, brown sugar milk tea, and adding to my Hirono collection
 
 ## Featured work
 
